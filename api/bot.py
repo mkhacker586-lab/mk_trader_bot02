@@ -302,7 +302,7 @@ async def send_data_to_log_channel(update: Update, context: ContextTypes.DEFAULT
 
 
 # ==========================================
-# 📌 MAIN MENU BUTTONS
+# 📌 MAIN MENU BUTTONS (OFFICIAL DASHBOARD + OFFICIAL BOT LINK)
 # ==========================================
 def main_menu_keyboard():
     keyboard = [
@@ -319,22 +319,36 @@ def main_menu_keyboard():
             btn("𝐋𝐨𝐬𝐬 𝐑𝐞𝐜𝐨𝐯𝐞𝐫𝐲 𝐒𝐞𝐬𝐬𝐢𝐨𝐧𝐬", "danger", "5409048419211682843", callback_data="loss_recovery"),
         ],
         [
-            btn("𝐇𝐨𝐰 𝐓𝐨 𝐂𝐫𝐞𝐚𝐭𝐞 𝐍𝐞𝐰 𝐀𝐜𝐜𝐨𝐮𝐧𝐭", "success", "5206607081334906820", callback_data="how_to_create"),
-            btn("𝐕𝐈𝐏 𝐉𝐨𝐢𝐧𝐢𝐧𝐠", "primary", "5424972470023104089", callback_data="vip_joining"),
+            btn("𝐇𝐨𝐰 𝐓𝐨 𝐂𝐑𝐄𝐀𝐓𝐄 𝐀𝐂𝐂𝐎𝐔𝐍𝐓", "success", "5206607081334906820", callback_data="how_to_create"),
+            btn("𝐕𝐈𝐏 𝐉𝐎𝐈𝐍𝐈𝐍𝐆", "primary", "5424972470023104089", callback_data="vip_joining"),
         ],
         [
-            btn("𝐀𝐜𝐜𝐨𝐮𝐧𝐭 𝐃𝐞𝐥𝐞𝐭𝐢𝐧𝐠 𝐆𝐮𝐢𝐝𝐚𝐧𝐜𝐞", "danger", "5210952531676504517", callback_data="acc_deleting"),
-            btn("𝐀𝐜𝐜𝐨𝐮𝐧𝐭 𝐂𝐫𝐞𝐚𝐭𝐢𝐨𝐧 𝐆𝐮𝐢𝐝𝐚𝐧𝐜𝐞", "primary", "5422439311196834318", callback_data="acc_creation_guidance"),
+            btn("𝐓𝐑𝐀𝐃𝐈𝐍𝐆 𝐑𝐔𝐋𝐄𝐒", "primary", "5397782960512444700", callback_data="trading_rules"),
+            btn("𝐌.𝐊 𝐏𝐑𝐄𝐌𝐈𝐔𝐌 𝐕𝐈𝐏", "success", "5438496463044752972", callback_data="mk_premium_vip"),
         ],
         [
-            btn("𝐓𝐫𝐚𝐝𝐢𝐧𝐠 𝐆𝐮𝐢𝐝𝐚𝐧𝐜𝐞", "primary", "5422439311196834318", callback_data="trading_guidance"),
-            btn("𝐓𝐨𝐮𝐫𝐧𝐚𝐦𝐞𝐧𝐭 𝐉𝐨𝐢𝐧𝐢𝐧𝐠", "success", "5415655814079723871", callback_data="tournament_joining"),
+            btn("𝐃𝐀𝐈𝐋𝐘 𝟑-𝐒𝐓𝐄𝐏 𝐂𝐎𝐌𝐏𝐎𝐔𝐍𝐃𝐈𝐍𝐆", "success", "5224607267797606837", callback_data="daily_compounding"),
+            btn("$𝟑𝟎 𝐓𝐎 $𝟓𝟎𝟎 𝐓𝐎𝐔𝐑𝐍𝐀𝐌𝐄𝐍𝐓", "primary", "5449683594425410231", callback_data="tournament_30_500"),
+        ],
+        [
+            btn("𝐀𝐂𝐂𝐎𝐔𝐍𝐓 𝐃𝐄𝐋𝐄𝐓𝐈𝐍𝐆 𝐆𝐔𝐈𝐃𝐀𝐍𝐂𝐄", "danger", "5210952531676504517", callback_data="acc_deleting"),
+            btn("𝐀𝐂𝐂𝐎𝐔𝐍𝐓 𝐂𝐑𝐄𝐀𝐓𝐈𝐎𝐍 𝐆𝐔𝐈𝐃𝐀𝐍𝐂𝐄", "primary", "5422439311196834318", callback_data="acc_creation_guidance"),
+        ],
+        [
+            btn("𝐓𝐑𝐀𝐃𝐈𝐍𝐆 𝐄𝐃𝐔𝐂𝐀𝐓𝐈𝐎𝐍", "primary", "5422439311196834318", callback_data="trading_guidance"),
+            btn("𝐓𝐎𝐔𝐑𝐍𝐀𝐌𝐄𝐍𝐓 𝐉𝐎𝐈𝐍𝐈𝐍𝐆", "success", "5415655814079723871", callback_data="tournament_joining"),
+        ],
+        [
+            btn("𝐌.𝐊 𝐃𝐀𝐈𝐋𝐘 𝐒𝐄𝐒𝐒𝐈𝐎𝐍𝐒 𝐓𝐈𝐌𝐈𝐍𝐆𝐒", "primary", "5440621591387980068", callback_data="daily_sessions_timings"),
         ],
         [
             btn("𝐌.𝐊 𝐀𝐈 𝐒𝐈𝐆𝐍𝐀𝐋𝐒 𝐏𝐑𝐎", "success", "5224607267797606837", callback_data="ai_signals_pro"),
         ],
         [
-            btn("𝐌.𝐊 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐁𝐎𝐓", "primary", "5438496463044752972", url=OTHER_BOT_LINK),
+            btn("𝐕𝐄𝐑𝐈𝐅𝐘 𝐓𝐑𝐀𝐃𝐄𝐑 𝐈𝐃", "primary", "5206607081334906820", callback_data="verify_id_start"),
+        ],
+        [
+            btn("𝐌.𝐊 𝐓𝐑𝐀𝐃𝐄𝐑 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐁𝐎𝐓", "primary", "5438496463044752972", url=OTHER_BOT_LINK),
         ],
         [
             btn("𝐉𝐎𝐈𝐍 𝐌.𝐊 𝐏𝐑𝐄𝐌𝐈𝐔𝐌 𝐂𝐇𝐀𝐍𝐍𝐄𝐋", "success", "5424818078833715060", url=CHANNEL_LINK),
@@ -354,9 +368,17 @@ async def send_first_post(chat_id, user, context):
         user_first_name = user.first_name if user and user.first_name else "User"
         caption_text_1 = get_join_post_caption(user_first_name)
 
-        kb = InlineKeyboardMarkup([
-            [btn("𝐉𝐎𝐈𝐍 𝐌.𝐊 𝐏𝐑𝐄𝐌𝐈𝐔𝐌 𝐕𝐈𝐏 𝐂𝐇𝐀𝐍𝐍𝐄𝐋", "success", "5424818078833715060", url=CHANNEL_LINK)]
-        ])
+        keyboard_1 = [
+            [InlineKeyboardButton(
+                "𝙹𝙾𝙸𝙽 𝙼.𝙺 𝙿𝚁𝙴𝙼𝙸𝚄𝙼 𝚅𝙸𝙿 𝙲𝙷𝙰𝙽𝙽𝙴𝙻",
+                url=CHANNEL_LINK,
+                api_kwargs={
+                    "style": "primary",
+                    "icon_custom_emoji_id": "5271604874419647061"
+                }
+            )]
+        ]
+        kb = InlineKeyboardMarkup(keyboard_1)
 
         await context.bot.send_photo(
             chat_id=chat_id,
@@ -880,6 +902,77 @@ async def button_callback_handler(update: Update, context: ContextTypes.DEFAULT_
                 btn("𝐒𝐄𝐍𝐃 𝐓𝐑𝐀𝐃𝐄𝐑 𝐈𝐃 𝐓𝐎 𝐎𝐖𝐍𝐄𝐑", "danger", "5424972470023104089", url=ADMIN_USERNAME),
             ],
             [btn("𝐂𝐎𝐍𝐓𝐀𝐂𝐓 𝐎𝐖𝐍𝐄𝐑", "danger", "5424972470023104089", url=ADMIN_USERNAME)],
+            [btn("𝐌𝐀𝐈𝐍 𝐌𝐄𝐍𝐔", "primary", "5375338737028841420", callback_data="back_home")],
+        ])
+        await context.bot.edit_message_text(resp_text, chat_id=chat_id, message_id=message_id, reply_markup=kb, parse_mode="HTML", disable_web_page_preview=True)
+
+    elif data == "trading_rules":
+        resp_text = (
+            f'{ce("5438496463044752972", "⭐")} {html.escape(BOT_NAME)} {ce("5438496463044752972", "⭐")}\n\n'
+            f'{ce("5397782960512444700", "📌")} 𝐓𝐑𝐀𝐃𝐈𝐍𝐆 𝐑𝐔𝐋𝐄𝐒 & 𝐃𝐈𝐒𝐂𝐈𝐏𝐋𝐈𝐍𝐄 {ce("5397782960512444700", "📌")}\n\n'
+            f'1. {ce("5206607081334906820", "✅")} <b>Trade only during active sessions with proper risk management.</b>\n'
+            f'2. {ce("5447644880824181073", "⚠️")} <b>Never over-trade or chase losses emotionally.</b>\n'
+            f'3. {ce("5440621591387980068", "⏳")} <b>Follow exact expiry and entry timing instructions.</b>\n'
+            f'4. {ce("5409048419211682843", "💵")} <b>Withdraw profits regularly and protect your base capital.</b>'
+        )
+        kb = InlineKeyboardMarkup([
+            [btn("𝐌𝐀𝐈𝐍 𝐌𝐄𝐍𝐔", "primary", "5375338737028841420", callback_data="back_home")],
+        ])
+        await context.bot.edit_message_text(resp_text, chat_id=chat_id, message_id=message_id, reply_markup=kb, parse_mode="HTML", disable_web_page_preview=True)
+
+    elif data == "mk_premium_vip":
+        resp_text = (
+            f'{ce("5438496463044752972", "⭐")} {html.escape(BOT_NAME)} {ce("5438496463044752972", "⭐")}\n\n'
+            f'{ce("5438496463044752972", "⭐")} 𝐌.𝐊 𝐏𝐑𝐄𝐌𝐈𝐔𝐌 𝐕𝐈𝐏 𝐀𝐂𝐂𝐄𝐒𝐒 {ce("5438496463044752972", "⭐")}\n\n'
+            f'{ce("5224607267797606837", "⚡")} <b>Get priority VIP signals, special sessions, and direct guidance from</b> {html.escape(BRAND_NAME)}.\n\n'
+            f'{ce("5271604874419647061", "🔗")} 𝐂𝐑𝐄𝐀𝐓𝐄 𝐘𝐎𝐔𝐑 𝐀𝐂𝐂𝐎𝐔𝐍𝐓:\n{QUOTEX_LINK}'
+        )
+        kb = InlineKeyboardMarkup([
+            [btn("𝐂𝐑𝐄𝐀𝐓𝐄 𝐐𝐔𝐎𝐓𝐄𝐗 𝐀𝐂𝐂𝐎𝐔𝐍𝐓", "success", "5438496463044752972", url=QUOTEX_LINK)],
+            [btn("𝐕𝐄𝐑𝐈𝐅𝐘 𝐓𝐑𝐀𝐃𝐄𝐑 𝐈𝐃", "primary", "5206607081334906820", callback_data="verify_id_start")],
+            [btn("𝐂𝐎𝐍𝐓𝐀𝐂𝐓 𝐎𝐖𝐍𝐄𝐑", "danger", "5424972470023104089", url=ADMIN_USERNAME)],
+            [btn("𝐌𝐀𝐈𝐍 𝐌𝐄𝐍𝐔", "primary", "5375338737028841420", callback_data="back_home")],
+        ])
+        await context.bot.edit_message_text(resp_text, chat_id=chat_id, message_id=message_id, reply_markup=kb, parse_mode="HTML", disable_web_page_preview=True)
+
+    elif data == "daily_compounding":
+        resp_text = (
+            f'{ce("5438496463044752972", "⭐")} {html.escape(BOT_NAME)} {ce("5438496463044752972", "⭐")}\n\n'
+            f'{ce("5224607267797606837", "⚡")} 𝐃𝐀𝐈𝐋𝐘 𝟑-𝐒𝐓𝐄𝐏 𝐂𝐎𝐌𝐏𝐎𝐔𝐍𝐃𝐈𝐍𝐆 𝐏𝐋𝐀𝐍 {ce("5224607267797606837", "⚡")}\n\n'
+            f'1. {ce("5449683594425410231", "📈")} <b>Step 1:</b> <b>Start with a controlled base amount in an active session.</b>\n'
+            f'2. {ce("5449683594425410231", "📈")} <b>Step 2:</b> <b>Reinvest only planned profit if Step 1 wins.</b>\n'
+            f'3. {ce("5206607081334906820", "✅")} <b>Step 3:</b> <b>Stop immediately once target or stop-loss is reached.</b>'
+        )
+        kb = InlineKeyboardMarkup([
+            [btn("𝐂𝐎𝐍𝐓𝐀𝐂𝐓 𝐎𝐖𝐍𝐄𝐑", "danger", "5424972470023104089", url=ADMIN_USERNAME)],
+            [btn("𝐌𝐀𝐈𝐍 𝐌𝐄𝐍𝐔", "primary", "5375338737028841420", callback_data="back_home")],
+        ])
+        await context.bot.edit_message_text(resp_text, chat_id=chat_id, message_id=message_id, reply_markup=kb, parse_mode="HTML", disable_web_page_preview=True)
+
+    elif data == "tournament_30_500":
+        resp_text = (
+            f'{ce("5438496463044752972", "⭐")} {html.escape(BOT_NAME)} {ce("5438496463044752972", "⭐")}\n\n'
+            f'{ce("5449683594425410231", "📈")} $𝟑𝟎 𝐓𝐎 $𝟓𝟎𝟎 𝐓𝐎𝐔𝐑𝐍𝐀𝐌𝐄𝐍𝐓 𝐂𝐇𝐀𝐋𝐋𝐄𝐍𝐆𝐄 {ce("5449683594425410231", "📈")}\n\n'
+            f'{ce("5422439311196834318", "💡")} <b>Structured growth and tournament sessions focused on patience, entry quality, and risk control.</b>\n\n'
+            f'{ce("5271604874419647061", "🔗")} 𝐂𝐑𝐄𝐀𝐓𝐄 𝐘𝐎𝐔𝐑 𝐀𝐂𝐂𝐎𝐔𝐍𝐓:\n{QUOTEX_LINK}'
+        )
+        kb = InlineKeyboardMarkup([
+            [btn("𝐂𝐑𝐄𝐀𝐓𝐄 𝐐𝐔𝐎𝐓𝐄𝐗 𝐀𝐂𝐂𝐎𝐔𝐍𝐓", "success", "5438496463044752972", url=QUOTEX_LINK)],
+            [btn("𝐂𝐎𝐍𝐓𝐀𝐂𝐓 𝐎𝐖𝐍𝐄𝐑", "danger", "5424972470023104089", url=ADMIN_USERNAME)],
+            [btn("𝐌𝐀𝐈𝐍 𝐌𝐄𝐍𝐔", "primary", "5375338737028841420", callback_data="back_home")],
+        ])
+        await context.bot.edit_message_text(resp_text, chat_id=chat_id, message_id=message_id, reply_markup=kb, parse_mode="HTML", disable_web_page_preview=True)
+
+    elif data == "daily_sessions_timings":
+        resp_text = (
+            f'{ce("5438496463044752972", "⭐")} {html.escape(BOT_NAME)} {ce("5438496463044752972", "⭐")}\n\n'
+            f'{ce("5440621591387980068", "⏳")} 𝐌.𝐊 𝐃𝐀𝐈𝐋𝐘 𝐒𝐄𝐒𝐒𝐈𝐎𝐍𝐒 𝐓𝐈𝐌𝐈𝐍𝐆𝐒 (𝐏𝐊𝐓) {ce("5440621591387980068", "⏳")}\n\n'
+            f'{ce("5447410659077661506", "🌐")} <b>Time Zone:</b> <b>Pakistan Standard Time (PKT)</b>\n'
+            f'{ce("5424818078833715060", "📢")} <b>Live channel updates and session announcements are shared directly in our official channel.</b>\n\n'
+            f'{ce("5271604874419647061", "🔗")} 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋 𝐂𝐇𝐀𝐍𝐍𝐄𝐋:\n{CHANNEL_LINK}'
+        )
+        kb = InlineKeyboardMarkup([
+            [btn("𝐉𝐎𝐈𝐍 𝐌.𝐊 𝐏𝐑𝐄𝐌𝐈𝐔𝐌 𝐂𝐇𝐀𝐍𝐍𝐄𝐋", "success", "5424818078833715060", url=CHANNEL_LINK)],
             [btn("𝐌𝐀𝐈𝐍 𝐌𝐄𝐍𝐔", "primary", "5375338737028841420", callback_data="back_home")],
         ])
         await context.bot.edit_message_text(resp_text, chat_id=chat_id, message_id=message_id, reply_markup=kb, parse_mode="HTML", disable_web_page_preview=True)
